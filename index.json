@@ -86,7 +86,8 @@
       "genre_slug": "horror-game",
       "note": "心理ホラーゲームの公式ティーザー",
       "tags": [
-        "ホラー・ゲーム作品"
+        "ホラー・ゲーム作品",
+        "カメラワーク・映像演出"
       ],
       "duration_ms": 61875,
       "width": 1280,
@@ -166,7 +167,8 @@
       "genre_slug": "ai-video",
       "note": "Opusで実写っぽい動画を作る方法の解説",
       "tags": [
-        "AI動画・生成演出"
+        "AI動画・生成演出",
+        "カメラワーク・映像演出"
       ],
       "duration_ms": 108000,
       "width": 1920,
@@ -206,7 +208,8 @@
       "genre_slug": "3d-character",
       "note": "Opusでの3D顔モデルの作り方",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 14500,
       "width": 900,
@@ -246,7 +249,8 @@
       "genre_slug": "horror-game",
       "note": "Claudeが各技術で組んだホラーハウス比較",
       "tags": [
-        "ホラー・ゲーム作品"
+        "ホラー・ゲーム作品",
+        "AI動画・生成演出"
       ],
       "duration_ms": 23000,
       "width": 1080,
@@ -286,7 +290,9 @@
       "genre_slug": "3d-character",
       "note": "引用先の3Dキャラモデリング動画。リファレンス作成の補足",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "美少女・アニメ/3D",
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 10333,
       "width": 3840,
@@ -326,6 +332,7 @@
       "genre_slug": "3d-character",
       "note": "Google GNMで実写表情を3Dキャラへ",
       "tags": [
+        "美少女・アニメ/3D",
         "3D・Live2D・キャラ制作"
       ],
       "duration_ms": 9933,
@@ -366,7 +373,9 @@
       "genre_slug": "3d-character",
       "note": "Opus 5.6の3Dキャラモデリング",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "美少女・アニメ/3D",
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 10333,
       "width": 3840,
@@ -406,7 +415,8 @@
       "genre_slug": "horror-game",
       "note": "ローグライクの自動デバッグ・レベリング",
       "tags": [
-        "ホラー・ゲーム作品"
+        "ホラー・ゲーム作品",
+        "AI動画・生成演出"
       ],
       "duration_ms": 30831,
       "width": 1920,
@@ -446,6 +456,7 @@
       "genre_slug": "3d-character",
       "note": "商用利用OKのAIモデル（髪型）データベース",
       "tags": [
+        "美少女・実写",
         "3D・Live2D・キャラ制作"
       ],
       "duration_ms": 9241,
@@ -486,7 +497,9 @@
       "genre_slug": "ai-video",
       "note": "静止画をしゃべらせるリップシンク",
       "tags": [
-        "AI動画・生成演出"
+        "美少女・アニメ/3D",
+        "AI動画・生成演出",
+        "3D・Live2D・キャラ制作"
       ],
       "duration_ms": 14166,
       "width": 720,
@@ -566,7 +579,10 @@
       "genre_slug": "ai-video",
       "note": "Grok Imagineの疑似R2V。音はSUNO",
       "tags": [
-        "AI動画・生成演出"
+        "美少女・アニメ/3D",
+        "AI動画・生成演出",
+        "カメラワーク・映像演出",
+        "サウンド・音楽"
       ],
       "duration_ms": 15000,
       "width": 1280,
@@ -646,6 +662,7 @@
       "genre_slug": "ai-video",
       "note": "AIクレイアニメの作り方",
       "tags": [
+        "美少女・アニメ/3D",
         "AI動画・生成演出"
       ],
       "duration_ms": 45300,
@@ -686,6 +703,7 @@
       "genre_slug": "3d-character",
       "note": "OBSで動くVtuber",
       "tags": [
+        "美少女・アニメ/3D",
         "3D・Live2D・キャラ制作"
       ],
       "duration_ms": 22550,
@@ -726,6 +744,7 @@
       "genre_slug": "3d-character",
       "note": "Live2D専門用語でキャラを動かすコツ",
       "tags": [
+        "美少女・アニメ/3D",
         "3D・Live2D・キャラ制作"
       ],
       "duration_ms": 10000,
@@ -766,7 +785,8 @@
       "genre_slug": "3d-character",
       "note": "1枚の写真をthree.jsで動かす雨の路地",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "AI動画・生成演出",
+        "カメラワーク・映像演出"
       ],
       "duration_ms": 39700,
       "width": 1920,
@@ -806,7 +826,8 @@
       "genre_slug": "3d-character",
       "note": "画像からBlenderで街を構築",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 15000,
       "width": 1920,
@@ -846,6 +867,7 @@
       "genre_slug": "ai-video",
       "note": "リプ欄のプロンプト。無限KAWAIIフォトシュート動画",
       "tags": [
+        "美少女・アニメ/3D",
         "AI動画・生成演出"
       ],
       "duration_ms": 15041,
@@ -886,7 +908,8 @@
       "genre_slug": "3d-character",
       "note": "画像から3D。深度と法線で再ライティング",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 64526,
       "width": 3018,
@@ -926,6 +949,7 @@
       "genre_slug": "3d-character",
       "note": "パーツ分けからLive2D風アバター",
       "tags": [
+        "美少女・アニメ/3D",
         "3D・Live2D・キャラ制作"
       ],
       "duration_ms": 54432,
@@ -1006,7 +1030,8 @@
       "genre_slug": "horror-game",
       "note": "AIで作ったアニメ調シューティングの技術解説",
       "tags": [
-        "ホラー・ゲーム作品"
+        "ホラー・ゲーム作品",
+        "AI動画・生成演出"
       ],
       "duration_ms": 159840,
       "width": 1920,
@@ -1086,7 +1111,8 @@
       "genre_slug": "horror-game",
       "note": "ピクセルメトロイドヴァニアの制作ワークフロー",
       "tags": [
-        "ホラー・ゲーム作品"
+        "ホラー・ゲーム作品",
+        "AI動画・生成演出"
       ],
       "duration_ms": 220050,
       "width": 1920,
@@ -1206,7 +1232,7 @@
       "genre_slug": "horror-game",
       "note": "書店の隠しキャラ探しイベント。UIとゲーム性の参考",
       "tags": [
-        "ホラー・ゲーム作品"
+        "UI・モーション演出"
       ],
       "duration_ms": 13780,
       "width": 1080,
@@ -1246,7 +1272,8 @@
       "genre_slug": "3d-character",
       "note": "ピクセルアートの植物。引用元の技法をNeonに渡した作例",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 8000,
       "width": 1280,
@@ -1286,6 +1313,7 @@
       "genre_slug": "ui-motion",
       "note": "爆発的なモーショングラフィックスのプロンプト",
       "tags": [
+        "美少女・アニメ/3D",
         "UI・モーション演出"
       ],
       "duration_ms": 14173,
@@ -1366,7 +1394,8 @@
       "genre_slug": "camera-direction",
       "note": "カメラワークの名前24",
       "tags": [
-        "カメラワーク・映像演出"
+        "カメラワーク・映像演出",
+        "AI動画・生成演出"
       ],
       "duration_ms": 6000,
       "width": 1080,
@@ -1406,7 +1435,8 @@
       "genre_slug": "camera-direction",
       "note": "カメラワークの名前24",
       "tags": [
-        "カメラワーク・映像演出"
+        "カメラワーク・映像演出",
+        "AI動画・生成演出"
       ],
       "duration_ms": 6000,
       "width": 1080,
@@ -1526,7 +1556,8 @@
       "genre_slug": "3d-character",
       "note": "AI StudioのXR・インタラクティブ3D",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "UI・モーション演出"
       ],
       "duration_ms": 63000,
       "width": 3840,
@@ -1566,7 +1597,8 @@
       "genre_slug": "3d-character",
       "note": "ポーズ庫と服装庫のオープンソース",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 5178,
       "width": 1080,
@@ -1646,7 +1678,10 @@
       "genre_slug": "camera-direction",
       "note": "拍に合わせた編集とアメコミ演出",
       "tags": [
-        "カメラワーク・映像演出"
+        "カメラワーク・映像演出",
+        "AI動画・生成演出",
+        "UI・モーション演出",
+        "サウンド・音楽"
       ],
       "duration_ms": 30166,
       "width": 1920,
@@ -1846,7 +1881,8 @@
       "genre_slug": "3d-character",
       "note": "Blenderの部屋をUE5へ移す手順",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 46966,
       "width": 1920,
@@ -1886,7 +1922,8 @@
       "genre_slug": "ui-motion",
       "note": "AI指示用の専門用語ライブラリ（動く見本付き）",
       "tags": [
-        "UI・モーション演出"
+        "UI・モーション演出",
+        "カメラワーク・映像演出"
       ],
       "duration_ms": 32042,
       "width": 1920,
@@ -1926,7 +1963,8 @@
       "genre_slug": "ui-motion",
       "note": "専門用語ライブラリの紹介を引用した投稿",
       "tags": [
-        "UI・モーション演出"
+        "UI・モーション演出",
+        "カメラワーク・映像演出"
       ],
       "duration_ms": 15965,
       "width": 2852,
@@ -1966,7 +2004,8 @@
       "genre_slug": "horror-game",
       "note": "一文からClaudeが作ったドット絵シューティング",
       "tags": [
-        "ホラー・ゲーム作品"
+        "ホラー・ゲーム作品",
+        "AI動画・生成演出"
       ],
       "duration_ms": 133999,
       "width": 1920,
@@ -2006,7 +2045,9 @@
       "genre_slug": "ai-video",
       "note": "実写プレビズから実写アニメ合成",
       "tags": [
-        "AI動画・生成演出"
+        "美少女・アニメ/3D",
+        "AI動画・生成演出",
+        "カメラワーク・映像演出"
       ],
       "duration_ms": 41416,
       "width": 1080,
@@ -2046,7 +2087,8 @@
       "genre_slug": "camera-direction",
       "note": "モーションリファレンスサイトの改修",
       "tags": [
-        "カメラワーク・映像演出"
+        "カメラワーク・映像演出",
+        "UI・モーション演出"
       ],
       "duration_ms": 20768,
       "width": 1210,
@@ -2086,7 +2128,8 @@
       "genre_slug": "horror-game",
       "note": "OpusとGrokとthree.jsのゲーム試作",
       "tags": [
-        "ホラー・ゲーム作品"
+        "ホラー・ゲーム作品",
+        "3D・Live2D・キャラ制作"
       ],
       "duration_ms": 59150,
       "width": 2560,
@@ -2166,6 +2209,7 @@
       "genre_slug": "3d-character",
       "note": "2D絵を3Dっぽく見せるツール",
       "tags": [
+        "美少女・アニメ/3D",
         "3D・Live2D・キャラ制作"
       ],
       "duration_ms": 41732,
@@ -2206,7 +2250,9 @@
       "genre_slug": "ai-video",
       "note": "時間停止の中をカメラが飛び回るAIアニメ演出",
       "tags": [
-        "AI動画・生成演出"
+        "美少女・アニメ/3D",
+        "AI動画・生成演出",
+        "カメラワーク・映像演出"
       ],
       "duration_ms": 15040,
       "width": 1280,
@@ -2326,7 +2372,8 @@
       "genre_slug": "3d-character",
       "note": "引用先のポーズ量産動画。ChatGPTでのポーズ量産",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 30660,
       "width": 720,
@@ -2366,7 +2413,8 @@
       "genre_slug": "3d-character",
       "note": "ポーズ参照の作例",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 30660,
       "width": 720,
@@ -2486,7 +2534,8 @@
       "genre_slug": "ui-motion",
       "note": "1プロンプトのモーショングラフィックス比較",
       "tags": [
-        "UI・モーション演出"
+        "UI・モーション演出",
+        "AI動画・生成演出"
       ],
       "duration_ms": 15000,
       "width": 1920,
@@ -2526,6 +2575,7 @@
       "genre_slug": "ai-video",
       "note": "GPT ImageとGrok動画でダンス動画",
       "tags": [
+        "美少女・アニメ/3D",
         "AI動画・生成演出"
       ],
       "duration_ms": 10041,
@@ -2566,7 +2616,8 @@
       "genre_slug": "3d-character",
       "note": "歩行スプライトを滑らかにする方法",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 6933,
       "width": 1440,
@@ -2606,6 +2657,7 @@
       "genre_slug": "3d-character",
       "note": "Tripoでオリキャラをモデリングしダンスまで",
       "tags": [
+        "美少女・アニメ/3D",
         "3D・Live2D・キャラ制作"
       ],
       "duration_ms": 20708,
@@ -2646,6 +2698,7 @@
       "genre_slug": "3d-character",
       "note": "Tripoでオリキャラをモデリングしダンスまで",
       "tags": [
+        "美少女・アニメ/3D",
         "3D・Live2D・キャラ制作"
       ],
       "duration_ms": 9000,
@@ -2686,6 +2739,7 @@
       "genre_slug": "3d-character",
       "note": "Tripoでオリキャラをモデリングしダンスまで",
       "tags": [
+        "美少女・アニメ/3D",
         "3D・Live2D・キャラ制作"
       ],
       "duration_ms": 60650,
@@ -2726,7 +2780,8 @@
       "genre_slug": "3d-character",
       "note": "Blender素材からゲーム実装までの全工程",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "ホラー・ゲーム作品"
       ],
       "duration_ms": 1283500,
       "width": 1920,
@@ -2766,7 +2821,8 @@
       "genre_slug": "3d-character",
       "note": "HYPER3Dで3Dシーンを組み上げる",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 26383,
       "width": 1920,
@@ -2806,6 +2862,7 @@
       "genre_slug": "ai-video",
       "note": "9in1プロンプトとMiniMax動画",
       "tags": [
+        "美少女・実写",
         "AI動画・生成演出"
       ],
       "duration_ms": 10125,
@@ -2846,7 +2903,8 @@
       "genre_slug": "3d-character",
       "note": "1枚の画像からエージェントが3Dシーンを構築",
       "tags": [
-        "3D・Live2D・キャラ制作"
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
       ],
       "duration_ms": 26383,
       "width": 1920,
@@ -2871,5 +2929,44 @@
         "repost_count": 214
       }
     }
-  ]
+  ],
+  "tags": [
+    {
+      "name": "美少女・実写",
+      "count": 2
+    },
+    {
+      "name": "美少女・アニメ/3D",
+      "count": 18
+    },
+    {
+      "name": "AI動画・生成演出",
+      "count": 36
+    },
+    {
+      "name": "ホラー・ゲーム作品",
+      "count": 11
+    },
+    {
+      "name": "UI・モーション演出",
+      "count": 19
+    },
+    {
+      "name": "3D・Live2D・キャラ制作",
+      "count": 26
+    },
+    {
+      "name": "カメラワーク・映像演出",
+      "count": 12
+    },
+    {
+      "name": "サウンド・音楽",
+      "count": 3
+    },
+    {
+      "name": "その他",
+      "count": 1
+    }
+  ],
+  "tag_mode": "multi"
 }
