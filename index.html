@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0b0d12">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="動画ストック">
 <meta name="robots" content="noindex">
 <title>X 参考動画ストック</title>
 <style>
@@ -108,6 +115,24 @@
   .chip { min-height: 40px; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
   .btn { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
   .more { min-height: 32px; padding: 4px 0; }
+  .bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 6px 8px 6px 10px;
+  }
+  .bar .pills { flex: 1 1 auto; min-width: 0; align-items: center; }
+  .bar-actions { display: flex; gap: 6px; flex: 0 0 auto; }
+  .bar .btn {
+    flex: 0 0 auto; min-height: 40px; min-width: 56px; padding: 6px 14px;
+    border-radius: 10px; font-size: 14px;
+  }
+  .btn.detail { background: transparent; color: var(--text); border-color: var(--line); }
+  .btn.detail[aria-expanded="true"] { background: var(--panel-2); border-color: var(--accent); color: #c9d6ff; }
+  .details {
+    padding: 4px 14px 14px; display: flex; flex-direction: column; gap: 8px;
+    border-top: 1px solid var(--line);
+  }
+  .details[hidden] { display: none; }
+  .details .actions { margin-top: 2px; }
   @media (max-width: 700px) {
     h1 { font-size: 22px; }
     header { padding: 20px 14px 10px; }
@@ -231,35 +256,40 @@ function card(item) {
     ? "<p class=\"src\">動画は" + (item.video_source === "quoted" ? "引用元" : "返信先") + "のポストに付いています" + (item.source_url ? " · <a href=\"" + escapeHtml(item.source_url) + "\" target=\"_blank\" rel=\"noopener\">元ポスト</a>" : "") + "</p>"
     : "";
   const text = item.text || "";
-  const long = text.length > 180;
   el.innerHTML = `
     <video controls playsinline webkit-playsinline preload="none" poster="${escapeHtml(item.preview_image_url || "")}" src="${escapeHtml(item.mp4_url)}"></video>
-    <div class="body">
+    <div class="bar">
       <div class="pills">
         <span class="pill genre">${escapeHtml(item.genre)}</span>
-        <span class="pill ${item.media_type === "animated_gif" ? "gif" : ""}">${mediaLabel}</span>
+        ${item.media_type === "animated_gif" ? "<span class=\"pill gif\">GIF</span>" : ""}
         <span class="pill">${fmtDuration(item.duration_ms)}</span>
-        ${multi}${local}
+        ${multi}
       </div>
+      <div class="bar-actions">
+        <button class="btn detail" type="button" aria-expanded="false">詳細</button>
+        <button class="btn dl" type="button" aria-label="ダウンロード">DL</button>
+      </div>
+    </div>
+    <div class="details" hidden>
+      <div class="pills">${local}</div>
       <div class="author">${escapeHtml(item.author_name)} <span class="handle">@${escapeHtml(item.author_username)}</span></div>
       <div class="date">${escapeHtml(item.created_at_jst || "")}</div>
       <div class="note">${escapeHtml(item.note || "")}</div>
-      <div class="text ${long ? "clamp" : ""}">${escapeHtml(text)}</div>
-      ${long ? "<button class=\"more\" type=\"button\">続きを読む</button>" : ""}
+      <div class="text">${escapeHtml(text)}</div>
       ${sourceNote}
       <div class="actions">
-        <button class="btn dl" type="button">ダウンロード</button>
         <a class="btn x" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">Xで見る</a>
       </div>
     </div>`;
-  const more = el.querySelector(".more");
-  if (more) {
-    more.addEventListener("click", () => {
-      const t = el.querySelector(".text");
-      const open = t.classList.toggle("clamp") === false;
-      more.textContent = open ? "閉じる" : "続きを読む";
-    });
-  }
+  const detailBtn = el.querySelector(".detail");
+  const details = el.querySelector(".details");
+  if (!local) el.querySelector(".details .pills").remove();
+  detailBtn.addEventListener("click", () => {
+    const open = details.hidden;
+    details.hidden = !open;
+    detailBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    detailBtn.textContent = open ? "閉じる" : "詳細";
+  });
   el.querySelector(".dl").addEventListener("click", (ev) => downloadItem(item, ev.currentTarget));
   return el;
 }
