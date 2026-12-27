@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0b0d12">
 <meta name="robots" content="noindex">
 <title>X 参考動画ストック</title>
@@ -175,7 +176,7 @@ function toast(msg) {
   toast._t = setTimeout(() => el.classList.remove("show"), 4200);
 }
 function escapeHtml(s) {
-  return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&", "<": "<", ">": ">", '"': """, "'": "&#39;" }[c]));
 }
 
 function renderStats() {
@@ -264,7 +265,7 @@ function card(item) {
 }
 
 async function fetchBlob(url) {
-  const res = await fetch(url);
+  const res = await fetch(url, { referrerPolicy: "no-referrer" });
   if (!res.ok) throw new Error("HTTP " + res.status);
   return await res.blob();
 }
