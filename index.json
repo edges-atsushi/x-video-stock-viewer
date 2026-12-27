@@ -1,14 +1,14 @@
 {
   "account": "EDGES_APPS",
   "user_id": "2439958405",
-  "updated_at_jst": "2026-12-27 10:38 JST",
+  "updated_at_jst": "2026-12-28 08:36 JST",
   "bookmarks_scanned": 99,
   "bookmark_pages": 1,
   "more_bookmarks": false,
-  "video_posts": 64,
-  "video_files": 70,
+  "video_posts": 78,
+  "video_files": 84,
   "animated_gif_posts": 0,
-  "own_video_posts": 60,
+  "own_video_posts": 74,
   "referenced_video_posts": [
     {
       "post_id": "2136069951475851303",
@@ -31,18 +31,18 @@
       "source_post_id": "2104901825271128115"
     }
   ],
-  "downloaded_local": 30,
-  "download_policy": "動画ファイルが60本を超えたため、新しい順に30本だけローカル保存。残りは mp4_url から随時取得可能。",
+  "downloaded_local": 44,
+  "download_policy": "新しく追加した動画はローカル保存。以前の方針でローカル保存した新しい順の30本も保持。ローカルにない動画は mp4_url から随時取得可能。",
   "genres": [
     {
       "name": "ホラー・ゲーム作品",
       "slug": "horror-game",
-      "count": 11
+      "count": 17
     },
     {
       "name": "AI動画・生成演出",
       "slug": "ai-video",
-      "count": 13
+      "count": 18
     },
     {
       "name": "UI・モーション演出",
@@ -57,7 +57,7 @@
     {
       "name": "3D・Live2D・キャラ制作",
       "slug": "3d-character",
-      "count": 25
+      "count": 27
     },
     {
       "name": "サウンド・音楽",
@@ -67,10 +67,582 @@
     {
       "name": "その他",
       "slug": "other",
-      "count": 1
+      "count": 2
     }
   ],
   "items": [
+    {
+      "id": "2136679445360742668",
+      "post_id": "2136679445360742668",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/gyoraidou/status/2136679445360742668",
+      "author_name": "ぶりお",
+      "author_username": "gyoraidou",
+      "created_at": "2026-12-26T04:24:12.000Z",
+      "created_at_jst": "2026-12-26 13:24 JST",
+      "text": "AIアニメで11万再生した人の作り方\n\n①Midjourneyでキャラを作る\n②Kling 4.5で動かす\n③同じ主人公で短編をシリーズ化する\n\nフォロワー1,500人でも\n外に流れる時代になった https://t.co/lKbjYqqSn7",
+      "genre": "AI動画・生成演出",
+      "genre_slug": "ai-video",
+      "note": "MidjourneyとKlingで作るAIアニメ短編の作り方",
+      "tags": [
+        "美少女・アニメ/3D",
+        "AI動画・生成演出"
+      ],
+      "duration_ms": 116234,
+      "width": 1280,
+      "height": 720,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135578644282286080/img/mtFWjyLnFFzC_dkD.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2135578644282286080/vid/avc1/1280x720/7e-fAhFAQl6dM6Dc.mp4",
+      "mp4_bitrate": 2176000,
+      "local_file": "videos/ai-video/2136679445360742668.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2136679445360742668",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 2,
+      "metrics": {
+        "bookmark_count": 1396,
+        "impression_count": 146661,
+        "like_count": 2759,
+        "quote_count": 13,
+        "reply_count": 18,
+        "repost_count": 173
+      }
+    },
+    {
+      "id": "2137205869653950951",
+      "post_id": "2137205869653950951",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/ttAIart/status/2137205869653950951",
+      "author_name": "てぃーす@AIイラスト",
+      "author_username": "ttAIart",
+      "created_at": "2026-12-27T15:16:01.000Z",
+      "created_at_jst": "2026-12-28 00:16 JST",
+      "text": "このプロンプトは完璧すぎてビックリした🙀\n\nMuseがキャラクター再現をとても忠実におこなう事も証明できてしまった✨️\n\n#黒髪少女 https://t.co/KRmxiLVEJg https://t.co/8iRvZdPB6D",
+      "genre": "AI動画・生成演出",
+      "genre_slug": "ai-video",
+      "note": "絵の具で足元から組み上がる黒髪少女のキャラクター再現",
+      "tags": [
+        "美少女・アニメ/3D",
+        "AI動画・生成演出",
+        "カメラワーク・映像演出"
+      ],
+      "duration_ms": 15000,
+      "width": 720,
+      "height": 1280,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137205701089042432/img/m7GU2KaUtFqwtAYN.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2137205701089042432/vid/avc1/720x1280/bhKanMrq0LVobcI-.mp4",
+      "mp4_bitrate": 2176000,
+      "local_file": "videos/ai-video/2137205869653950951.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2137205869653950951",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 3,
+      "metrics": {
+        "bookmark_count": 329,
+        "impression_count": 26408,
+        "like_count": 602,
+        "quote_count": 3,
+        "reply_count": 15,
+        "repost_count": 46
+      }
+    },
+    {
+      "id": "2135973663761719440",
+      "post_id": "2135973663761719440",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/jcerux/status/2135973663761719440",
+      "author_name": "celin",
+      "author_username": "jcerux",
+      "created_at": "2026-12-24T05:39:40.000Z",
+      "created_at_jst": "2026-12-24 14:39 JST",
+      "text": "Don't play this alone! https://t.co/R6E3p0Eo04 https://t.co/XQa14L4TxL",
+      "genre": "ホラー・ゲーム作品",
+      "genre_slug": "horror-game",
+      "note": "廃屋を一人称で探索するホラー映像",
+      "tags": [
+        "ホラー・ゲーム作品",
+        "カメラワーク・映像演出"
+      ],
+      "duration_ms": 55530,
+      "width": 720,
+      "height": 992,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135973628458283008/img/ThP80RSK1sOQukNC.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2135973628458283008/vid/avc1/720x992/-7Q9ZDjJGCCagLMq.mp4",
+      "mp4_bitrate": 2176000,
+      "local_file": "videos/horror-game/2135973663761719440.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2135973663761719440",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 5,
+      "metrics": {
+        "bookmark_count": 237,
+        "impression_count": 92069,
+        "like_count": 754,
+        "quote_count": 4,
+        "reply_count": 238,
+        "repost_count": 197
+      }
+    },
+    {
+      "id": "2137035747269988580",
+      "post_id": "2137035747269988580",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/fanju_ai/status/2137035747269988580",
+      "author_name": "饭局",
+      "author_username": "fanju_ai",
+      "created_at": "2026-12-27T04:00:01.000Z",
+      "created_at_jst": "2026-12-27 13:00 JST",
+      "text": "换人 + 换发型 + 定向改衣色，一气呵成零油光 ✨🎥本机 RTX 5090 + ComfyUI（MiniMax H3 + Mie-Tela）实跑参数：• 一采：0.55 MP / 226 帧 ｜ character_swap (0.80) + Motion_Repair_V2 (0.45) + 写实人像去油 LoRA（强锁脸不发油）• 二采：3D Latent 放大至 1.4 MP（992×1472）｜ euler 3 步 + 低重绘 0.22 锁脸提质• 耗时：9.4 秒全长一采 + 二采仅 4 分 10 秒原片米白开衫直接定向改成浅蓝针织，连低盘发、白色耳坠和俯身擦台面的手部细节都稳如实拍 👇#ComfyUI #MiniMaxH3 #AI视频",
+      "genre": "AI動画・生成演出",
+      "genre_slug": "ai-video",
+      "note": "ComfyUIで人物・髪型・服の色を差し替える写実動画",
+      "tags": [
+        "美少女・実写",
+        "AI動画・生成演出"
+      ],
+      "duration_ms": 9416,
+      "width": 992,
+      "height": 1472,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137032754533736448/img/850H-v3DijaxVbDE.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2137032754533736448/vid/avc1/992x1472/d4ZvUTtewTe5TfO9.mp4",
+      "mp4_bitrate": 10368000,
+      "local_file": "videos/ai-video/2137035747269988580.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2137035747269988580",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 6,
+      "metrics": {
+        "bookmark_count": 2490,
+        "impression_count": 197095,
+        "like_count": 3024,
+        "quote_count": 5,
+        "reply_count": 81,
+        "repost_count": 127
+      }
+    },
+    {
+      "id": "2136879709401313626",
+      "post_id": "2136879709401313626",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/Osmg900/status/2136879709401313626",
+      "author_name": "Osmg",
+      "author_username": "Osmg900",
+      "created_at": "2026-12-26T17:39:58.000Z",
+      "created_at_jst": "2026-12-27 02:39 JST",
+      "text": "Introducing 3D Flesh\n\nFully destructible bodies \nThis is part of the technology I’m developing for my new game.\n@s8box  Hey , can I keep the model? I’m begging you! 🥺🙏\nMusic:  Left 4 Dead - Main Menu Theme\n#sbox  #IndieGame #Sandbox  #gore https://t.co/j4YHDY2j42",
+      "genre": "3D・Live2D・キャラ制作",
+      "genre_slug": "3d-character",
+      "note": "破壊可能な3D肉体「3D Flesh」のゲーム向け技術紹介",
+      "tags": [
+        "3D・Live2D・キャラ制作",
+        "ホラー・ゲーム作品"
+      ],
+      "duration_ms": 57376,
+      "width": 1920,
+      "height": 1080,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136878212374286337/img/X9Nv7cPuBO2yKpOP.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2136878212374286337/vid/avc1/1280x720/x8U_V-6JIiDmMMFN.mp4?tag=14",
+      "mp4_bitrate": 2176000,
+      "local_file": "videos/3d-character/2136879709401313626.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2136879709401313626",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 7,
+      "metrics": {
+        "bookmark_count": 1319,
+        "impression_count": 129278,
+        "like_count": 2618,
+        "quote_count": 11,
+        "reply_count": 78,
+        "repost_count": 153
+      }
+    },
+    {
+      "id": "1999874342881271902",
+      "post_id": "1999874342881271902",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/efusc5/status/1999874342881271902",
+      "author_name": "神影録/ShineiRoku",
+      "author_username": "efusc5",
+      "created_at": "2025-12-13T16:09:33.000Z",
+      "created_at_jst": "2025-12-14 01:09 JST",
+      "text": "#神影録 #ShineiRoku https://t.co/VMjQadjVxw",
+      "genre": "ホラー・ゲーム作品",
+      "genre_slug": "horror-game",
+      "note": "自然に宿る神を描く『神影録』のホラー映像",
+      "tags": [
+        "ホラー・ゲーム作品"
+      ],
+      "duration_ms": 43500,
+      "width": 720,
+      "height": 1280,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1999874265651486720/img/y5tvzUNdjbarexZM.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/1999874265651486720/vid/avc1/720x1280/C7t1h1LWnUwCeE2u.mp4",
+      "mp4_bitrate": 2176000,
+      "local_file": "videos/horror-game/1999874342881271902.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "1999874342881271902",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 8,
+      "metrics": {
+        "bookmark_count": 19531,
+        "impression_count": 2170941,
+        "like_count": 77108,
+        "quote_count": 345,
+        "reply_count": 132,
+        "repost_count": 9699
+      }
+    },
+    {
+      "id": "2137100667663851690",
+      "post_id": "2137100667663851690",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/under_door_/status/2137100667663851690",
+      "author_name": "アンダードア / UnderDoor",
+      "author_username": "under_door_",
+      "created_at": "2026-12-27T08:17:59.000Z",
+      "created_at_jst": "2026-12-27 17:17 JST",
+      "text": "廃遊園地を探索するゲームを制作中です https://t.co/xj40pp6I9f",
+      "genre": "ホラー・ゲーム作品",
+      "genre_slug": "horror-game",
+      "note": "廃遊園地を探索するゲームの制作中映像",
+      "tags": [
+        "ホラー・ゲーム作品"
+      ],
+      "duration_ms": 6016,
+      "width": 1920,
+      "height": 1080,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137083494618759168/img/MoeiQUgb_evpVHC7.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2137083494618759168/vid/avc1/1280x720/kKTGKeL-Ace0bARZ.mp4?tag=14",
+      "mp4_bitrate": 2176000,
+      "local_file": "videos/horror-game/2137100667663851690.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2137100667663851690",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 9,
+      "metrics": {
+        "bookmark_count": 90,
+        "impression_count": 10850,
+        "like_count": 374,
+        "quote_count": 1,
+        "reply_count": 3,
+        "repost_count": 41
+      }
+    },
+    {
+      "id": "2136942977163612364",
+      "post_id": "2136942977163612364",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/Ryomenex/status/2136942977163612364",
+      "author_name": "Ryomen",
+      "author_username": "Ryomenex",
+      "created_at": "2026-12-26T21:51:22.000Z",
+      "created_at_jst": "2026-12-27 06:51 JST",
+      "text": "my first prompt made Opus 5.6 look useless. my second one made people ask where i filmed this\n\ni changed one thing. not a single word about the skater\n\nbottom is the first prompt, top is the final one. same model, same hill in Cape Town, same 16 seconds\n\nlook at the bottom one. a toy on an empty road, flat light, nothing moving around him. now look at the top. wet asphalt, birds bursting off the curb, Table Mountain behind the houses, late sun in every puddle. he is the same skater in both\n\nthe model was never the problem. my first prompt just never told it what the street felt like",
+      "genre": "AI動画・生成演出",
+      "genre_slug": "ai-video",
+      "note": "Opus 5.6の初稿と改善プロンプトによる映像比較",
+      "tags": [
+        "AI動画・生成演出",
+        "カメラワーク・映像演出"
+      ],
+      "duration_ms": 15958,
+      "width": 1080,
+      "height": 1216,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136938377505071104/img/BN6OBXbSW0bHmAW4.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2136938377505071104/vid/avc1/1080x1216/1ls3I7Js4apaIRVc.mp4",
+      "mp4_bitrate": 10368000,
+      "local_file": "videos/ai-video/2136942977163612364.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2136942977163612364",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 10,
+      "metrics": {
+        "bookmark_count": 1812,
+        "impression_count": 187294,
+        "like_count": 1339,
+        "quote_count": 14,
+        "reply_count": 59,
+        "repost_count": 95
+      }
+    },
+    {
+      "id": "2136824362124857658",
+      "post_id": "2136824362124857658",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/x_sanjin/status/2136824362124857658",
+      "author_name": "熊三金Cole",
+      "author_username": "x_sanjin",
+      "created_at": "2026-12-26T14:00:02.000Z",
+      "created_at_jst": "2026-12-26 23:00 JST",
+      "text": "卧槽，Muse 连底妆那点粉感都做出来了\n\n眼下微微泛红，碎发贴着脸，眼睛里还能看到窗户的倒影，真有种手机凑近拍人的感觉\n\n想做这种近距离人像，我按这个画面整理了一版提示词，直接复制给 Muse 就能拿去试\n\n【人像视频提示词】\n\n生成一段 9 秒的写实竖屏人像视频，9:16 画幅，单镜头连续拍摄\n\n主体是一位成年东亚女性，黑色长发，淡妆，穿简单的浅色上衣，坐在室内窗边\n\n镜头贴近面部，从额头到下巴的近距离特写，脸部占据大部分画面，头顶和肩膀可以自然裁切，背景只保留少量模糊的室内暗部\n\n她的脸朝向画面右侧，开头视线轻轻看向镜头，随后缓慢移向窗外，头部只转动很小的角度，中间自然眨一次眼，嘴唇放松闭合，不说话，不刻意微笑，不做夸张表情\n\n窗外柔和的日光从画面右侧照进来，眼睛里留下真实的窗框倒影，鼻梁、脸颊和嘴唇有细微高光，背光侧自然变暗，转头时光影随着面部朝向连续变化\n\n保留皮肤毛孔、细小绒毛、眼下轻微泛红、鼻翼与脸颊的肤色差异，底妆有一点真实粉感，嘴唇保留唇纹，不磨皮，不把皮肤做成均匀发亮的瓷面\n\n几缕细碎黑发落在额头和脸颊前，随人物动作轻微移动，发丝有粗细和虚实变化，不要整片黏在皮肤上\n\n镜头基本固定，只保留很轻的手持晃动，焦点跟随靠近镜头的眼睛，远侧脸颊和背景自然虚化，曝光和白平衡稳定\n\n全程保持同一张脸，眼睛大小、鼻形、下颌轮廓不随转头改变，不突然推镜，不切镜，不加字幕、音乐和美颜滤镜\n\n【出了第一版，按问题补一句】\n\n皮肤太光滑\n“保留鼻翼纹理、眼下细纹和脸颊轻微肤色不均，减少皮肤表面的均匀高光”\n\n动作太像摆拍\n“只保留一次自然眨眼和轻微视线移动，取消撩头发、歪头和刻意微笑”\n\n转头容易变脸\n“缩小转头幅度，改成眼睛先看向窗外，头部只轻轻跟随，保持原有五官比例”\n\n眼睛像玻璃珠\n“减弱虹膜亮度，保留眼睑投影，双眼反光来自同一扇窗，随角度自然变化”",
+      "genre": "AI動画・生成演出",
+      "genre_slug": "ai-video",
+      "note": "Museで作る写実的な近距離ポートレート動画",
+      "tags": [
+        "美少女・実写",
+        "AI動画・生成演出",
+        "カメラワーク・映像演出"
+      ],
+      "duration_ms": 9009,
+      "width": 720,
+      "height": 1280,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136754011793694720/img/eoQnrUnWqhFTYuof.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2136754011793694720/vid/avc1/720x1280/uhIDcJfb-fiyU31Y.mp4",
+      "mp4_bitrate": 2176000,
+      "local_file": "videos/ai-video/2136824362124857658.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2136824362124857658",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 11,
+      "metrics": {
+        "bookmark_count": 493,
+        "impression_count": 41962,
+        "like_count": 653,
+        "quote_count": 4,
+        "reply_count": 26,
+        "repost_count": 40
+      }
+    },
+    {
+      "id": "2136928281698111606",
+      "post_id": "2136928281698111606",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/Meetkow/status/2136928281698111606",
+      "author_name": "Meetkow Games | The Unworthy",
+      "author_username": "Meetkow",
+      "created_at": "2026-12-26T20:52:59.000Z",
+      "created_at_jst": "2026-12-27 05:52 JST",
+      "text": "If the demo messed with your head, imagine what 3 hours of the full game will do to you ☠️\n\nWe're only showing you a tiny fraction of the full game, what we're keeping from you is genuinely terrifying, by the time you finish the game, you won't be the same person… \n\nThe Unworthy, march 2027.\nUntil then, enjoy the demo and wishlist The Unworthy on Steam: https://t.co/kQ02RbZNNq\n\n#HorrorGame #psychologicalhorror",
+      "genre": "ホラー・ゲーム作品",
+      "genre_slug": "horror-game",
+      "note": "心理ホラー『The Unworthy』のデモ紹介",
+      "tags": [
+        "ホラー・ゲーム作品",
+        "カメラワーク・映像演出"
+      ],
+      "duration_ms": 13166,
+      "width": 2048,
+      "height": 1152,
+      "preview_image_url": "https://pbs.twimg.com/media/Hafk08mWYAANdeJ.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2136928146528124928/vid/avc1/3840x2160/43SFAqyHJX80m3K4.mp4",
+      "mp4_bitrate": 25128000,
+      "local_file": "videos/horror-game/2136928281698111606.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2136928281698111606",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 12,
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 1770,
+        "like_count": 49,
+        "quote_count": 1,
+        "reply_count": 3,
+        "repost_count": 11
+      }
+    },
+    {
+      "id": "2136774583709765896",
+      "post_id": "2136774583709765896",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/denfaminicogame/status/2136774583709765896",
+      "author_name": "電ファミニコゲーマー",
+      "author_username": "denfaminicogame",
+      "created_at": "2026-12-26T10:42:14.000Z",
+      "created_at_jst": "2026-12-26 19:42 JST",
+      "text": "「恐怖診断テスト」の結果で内容が変わるホラーゲーム『恐応研式 恐怖診断』に“最大4人”のオンラインマルチ追加へ。2027年1月6日に無料アプデ予定\nhttps://t.co/z8gDKwGyWR\n\n200万通りの組み合わせで“自分専用ホラー”が楽しめる注目作。マルチでは驚かせ役と被験者に分かれ、友達の苦手な物を仕込める https://t.co/OFDUjWDfAK",
+      "genre": "ホラー・ゲーム作品",
+      "genre_slug": "horror-game",
+      "note": "恐怖診断の結果で内容が変わるホラーゲームの紹介",
+      "tags": [
+        "ホラー・ゲーム作品"
+      ],
+      "duration_ms": 24866,
+      "width": 1280,
+      "height": 720,
+      "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2136774555817619456/pu/img/_APIS5dxst5Iy9XI.jpg",
+      "mp4_url": "https://video.twimg.com/ext_tw_video/2136774555817619456/pu/vid/avc1/1280x720/WMAlwRmn8JhLUX_P.mp4?tag=14",
+      "mp4_bitrate": 2176000,
+      "local_file": "videos/horror-game/2136774583709765896.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2136774583709765896",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 13,
+      "metrics": {
+        "bookmark_count": 1172,
+        "impression_count": 347735,
+        "like_count": 2802,
+        "quote_count": 180,
+        "reply_count": 7,
+        "repost_count": 558
+      }
+    },
+    {
+      "id": "2137083855177646399",
+      "post_id": "2137083855177646399",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/MeetkowJp/status/2137083855177646399",
+      "author_name": "Meetkow Games Jp",
+      "author_username": "MeetkowJp",
+      "created_at": "2026-12-27T07:11:10.000Z",
+      "created_at_jst": "2026-12-27 16:11 JST",
+      "text": "あなたが想像している以上に、『The Unworthy』にはまだ恐ろしい秘密が隠されています… ☠️\n\n今お見せしているのは、ゲームのほんの一部にすぎません。 まだ明かしていない恐怖が、たくさん待っています。\n\n最後までプレイし終えたとき、きっと今までと同じ自分ではいられないはず…。\n『The Unworthy』2027年3月発売。\n\nそれまでは、ぜひデモ版を楽しんでください。 Steamでウィッシュリスト登録もよろしくお願いします！\nhttps://t.co/3ciPbCcfBU\n#ホラゲ #ホラーゲーム #ホラー",
+      "genre": "ホラー・ゲーム作品",
+      "genre_slug": "horror-game",
+      "note": "心理ホラー『The Unworthy』の日本語デモ紹介",
+      "tags": [
+        "ホラー・ゲーム作品",
+        "カメラワーク・映像演出"
+      ],
+      "duration_ms": 13166,
+      "width": 2048,
+      "height": 1152,
+      "preview_image_url": "https://pbs.twimg.com/media/HahyLW5XYAAW4pc.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2137083562646007808/vid/avc1/3840x2160/Lj70pACmNCYMt-Oh.mp4",
+      "mp4_bitrate": 25128000,
+      "local_file": "videos/horror-game/2137083855177646399.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2137083855177646399",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 14,
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 565,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 1
+      }
+    },
+    {
+      "id": "2136746416424837380",
+      "post_id": "2136746416424837380",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/m4lkxx/status/2136746416424837380",
+      "author_name": "m4lka",
+      "author_username": "m4lkxx",
+      "created_at": "2026-12-26T08:50:19.000Z",
+      "created_at_jst": "2026-12-26 17:50 JST",
+      "text": "stop generating AI game slop with Opus 5.6 until you send this list to Claude\n\na f*cking goldmine for turning Claude Opus 5.6 into a 1-prompt 3D game studio...\n\n1.06M+ GitHub stars across 20 open-source 3D engine, physics, MCP and asset repos\n\nno real physics, no engine MCP, no 3D rigging = 15% of what Opus 5.6 can actually ship\n\n20 repos to feed Claude Code first:\n\n1. Claude Code -> Anthropic's official coding agent that runs Opus 5.6 and builds full games autonomously (160.5K ★)\nhttps://t.co/hkDgYdUK6K\n\n2. Anthropic Skills -> official reusable skill packs for 3D workflows, assets and game loops (212.3K ★)\nhttps://t.co/GeNXxJTLnQ\n\n3. MCP Servers -> official Model Context Protocol catalog connecting Claude to local tools and pipelines (93.2K ★)\nhttps://t.co/4lRM7BYGFD\n\n> 3D worlds & game engines:\n\n4. three.js -> 3D worlds, lighting, wet reflections and 60fps browser games in a single HTML file (122.7K ★)\nhttps://t.co/V6zTkj4GeA\n\n5. React Three Fiber -> build interactive 3D games and HUDs straight inside React (34.7K ★)\nhttps://t.co/qR41EjGLMy\n\n6. Drei -> ready-made 3D cameras, skyboxes, shadows and player controls (10.3K ★)\nhttps://t.co/rEu8FQvgLv\n\n7. PlayCanvas -> fast WebGL and WebGPU 3D engine built for smooth browser FPS (17.6K ★)\nhttps://t.co/RwZ6aU6hDd\n\n8. Babylon.js -> full 3D game engine with PBR materials, physics and spatial audio (26.8K ★)\nhttps://t.co/R1fEcJ6kSE\n\n9. Godot -> open-source 2D and 3D engine when you want to ship full native games (122.8K ★)\nhttps://t.co/8sElXYqvEk\n\n10. Bevy -> fast data-driven 3D game engine built in Rust for heavy scenes (50.9K ★)\nhttps://t.co/28Z3rE3ynN\n\n> engine MCP bridges, physics & 3D assets:\n\n11. Blender MCP -> lets Opus 5.6 model, light and export custom 3D levels directly inside Blender (41.4K ★)\nhttps://t.co/eYk5Hiz1AC\n\n12. Unity MCP -> bridges Claude Code straight into your live Unity Editor scenes and scripts (17.0K ★)\nhttps://t.co/cni1J73tOE\n\n13. Godot MCP -> launches Godot projects, builds scenes and debugs nodes straight from Claude (7.3K ★)\nhttps://t.co/DNCfQ77Z4q\n\n14. Rapier -> fast Rust/WASM 3D physics engine for vehicles, ragdolls and 60fps collisions (6.5K ★)\nhttps://t.co/5cpk0GC4lK\n\n15. Hunyuan3D-2 -> generates high-res textured 3D characters and props from text or images (16.1K ★)\nhttps://t.co/BdImrlUZwF\n\n16. UniRig -> automatically rigs animation skeletons onto any 3D character mesh (2.9K ★)\nhttps://t.co/SkLP2up7fK\n\n> VFX, shaders, audio & auto-playtest:\n\n17. Postprocessing -> volumetric fog, selective bloom, soft shadows and ACES filmic lighting (3.2K ★)\nhttps://t.co/4qOHcLb5Z1\n\n18. three.quarks -> GPU particle engine for explosions, magic spells, sparks and trails (1.6K ★)\nhttps://t.co/RD4HXeYlWT\n\n19. Tone.js -> code-generated synth soundtracks, engine sound and adaptive game music (15.2K ★)\nhttps://t.co/31hGLInKAG\n\n20. Playwright -> auto-playtest your 3D game in Chrome so Opus 5.6 inspects frames and fixes bugs itself (103.5K ★)\nhttps://t.co/ozMpNYd5D8\n\nstart with 3, not 20: three.js, rapier, mcp-for-blender\n\npaste this post into Claude Code and let it install what your game actually needs\n\nthen read how to build 3D games in Opus 5.6 below ↓",
+      "genre": "3D・Live2D・キャラ制作",
+      "genre_slug": "3d-character",
+      "note": "Opus 5.6で3Dゲームを作るためのオープンソース一覧",
+      "tags": [
+        "3D・Live2D・キャラ制作",
+        "AI動画・生成演出"
+      ],
+      "duration_ms": 19000,
+      "width": 1080,
+      "height": 1350,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136743923254992897/img/cH7Dn8JeATuKPiSr.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2136743923254992897/vid/avc1/1080x1350/Zz_yRRxGBjQiwru-.mp4",
+      "mp4_bitrate": 10368000,
+      "local_file": "videos/3d-character/2136746416424837380.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2136746416424837380",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 15,
+      "metrics": {
+        "bookmark_count": 3295,
+        "impression_count": 210581,
+        "like_count": 1529,
+        "quote_count": 22,
+        "reply_count": 74,
+        "repost_count": 185
+      }
+    },
+    {
+      "id": "2132391147121344800",
+      "post_id": "2132391147121344800",
+      "video_index": 1,
+      "video_count": 1,
+      "url": "https://x.com/hametarou03/status/2132391147121344800",
+      "author_name": "ハメたろう",
+      "author_username": "hametarou03",
+      "created_at": "2026-12-14T08:24:02.000Z",
+      "created_at_jst": "2026-12-14 17:24 JST",
+      "text": "この顔とπは殿堂入り確定だろw https://t.co/02TZGlcLdg",
+      "genre": "その他",
+      "genre_slug": "other",
+      "note": "実写の女性を映した短い動画",
+      "tags": [
+        "美少女・実写"
+      ],
+      "duration_ms": 5061,
+      "width": 1280,
+      "height": 720,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132391094235410432/img/6zBSYRQr4HjfOs9j.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2132391094235410432/vid/avc1/1280x720/CNay6m_xvi5Hxnaz.mp4?tag=14",
+      "mp4_bitrate": 2176000,
+      "local_file": "videos/other/2132391147121344800.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2132391147121344800",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null,
+      "bookmark_order": 16,
+      "metrics": {
+        "bookmark_count": 2221,
+        "impression_count": 273585,
+        "like_count": 6091,
+        "quote_count": 12,
+        "reply_count": 25,
+        "repost_count": 172
+      }
+    },
     {
       "id": "2136841372871352464",
       "post_id": "2136841372871352464",
@@ -102,7 +674,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 1,
+      "bookmark_order": 17,
       "metrics": {
         "bookmark_count": 29,
         "impression_count": 3683,
@@ -142,7 +714,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 2,
+      "bookmark_order": 18,
       "metrics": {
         "bookmark_count": 45,
         "impression_count": 6972,
@@ -183,7 +755,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 4,
+      "bookmark_order": 20,
       "metrics": {
         "bookmark_count": 451,
         "impression_count": 33641,
@@ -224,7 +796,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 5,
+      "bookmark_order": 21,
       "metrics": {
         "bookmark_count": 801,
         "impression_count": 31996,
@@ -265,7 +837,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 6,
+      "bookmark_order": 22,
       "metrics": {
         "bookmark_count": 857,
         "impression_count": 81842,
@@ -307,7 +879,7 @@
       "source_url": "https://x.com/zaramentic/status/2135735519447597542",
       "source_text": "Opus5.6の3Dキャラモデリング、わかった！！\n驚き要素がないかと思って色々アプローチしてたんですが、見つかりました！！！\n\nというか識者の情報でそろそろ皆さんお気づきだと思うんですがOpus5.6ではマジで「リファレンスと同じ3Dモデル」が作れます\ntripoでもまだこの領域にないのでは？\n\n自分で色々やってると顔や髪がうまくいかないってのがあると思うんですが、リファレンス側を詰めればそれも悩む必要がない、でかすぎる\n\nリファレンスにターンテーブル動画を作ろうねって話は以前からありましたが、その精度にこだわる話まではあまりされてなかった気がします、AIがまだ完璧には作れなかったからね\nこの前提があるなら、動画や設定画の品質を高めればいいので3Dをめっちゃ時間かけて直すより手軽に確実性をあげれるわけですね\n\n作例では髪、特に後ろが粗いですがこれはリファレンスの影響であって、元から意識して3Dモデルに適した物を用意してあげれば解決（体格は微妙だったので普通に調整入れてます、ごめんね）\nしかもOpusの自己評価はこれでも完成度80%なので、まだ自走で詰めれます\n\nリトポやリダクションの話は一旦置いといて、ひとまずAIがこの領域まできたことを喜びたい😭",
       "source_author_username": "zaramentic",
-      "bookmark_order": 7,
+      "bookmark_order": 23,
       "metrics": {
         "bookmark_count": 3429,
         "impression_count": 147697,
@@ -348,7 +920,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 8,
+      "bookmark_order": 24,
       "metrics": {
         "bookmark_count": 3374,
         "impression_count": 170958,
@@ -431,7 +1003,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 13,
+      "bookmark_order": 28,
       "metrics": {
         "bookmark_count": 183,
         "impression_count": 15531,
@@ -472,7 +1044,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 15,
+      "bookmark_order": 30,
       "metrics": {
         "bookmark_count": 637,
         "impression_count": 65041,
@@ -514,7 +1086,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 16,
+      "bookmark_order": 31,
       "metrics": {
         "bookmark_count": 7437,
         "impression_count": 627170,
@@ -554,7 +1126,7 @@
       "source_url": "https://x.com/anulagarwal/status/2132002352681173153",
       "source_text": "I uploaded 6 games on YouTube and they earned me $1,000+ so far!! \n\nSo I created a video showcasing how uploading games on YouTube works, monetizing them and my actual earnings :) \n\nI have +8 games in review, 15-20 games being built with AI & I have partnered with few other developers to bring their games to YouTube :D\n\nAt this point I have become a solo-publisher lol\n\nLet me know what other topics around game-dev/marketing should I cover",
       "source_author_username": "anulagarwal",
-      "bookmark_order": 22,
+      "bookmark_order": 37,
       "metrics": {
         "bookmark_count": 823,
         "impression_count": 51625,
@@ -597,7 +1169,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 23,
+      "bookmark_order": 38,
       "metrics": {
         "bookmark_count": 12311,
         "impression_count": 2431275,
@@ -637,7 +1209,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 26,
+      "bookmark_order": 41,
       "metrics": {
         "bookmark_count": 2854,
         "impression_count": 127883,
@@ -678,7 +1250,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 29,
+      "bookmark_order": 44,
       "metrics": {
         "bookmark_count": 6021,
         "impression_count": 380375,
@@ -719,7 +1291,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 30,
+      "bookmark_order": 45,
       "metrics": {
         "bookmark_count": 641,
         "impression_count": 50700,
@@ -760,7 +1332,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 31,
+      "bookmark_order": 46,
       "metrics": {
         "bookmark_count": 12871,
         "impression_count": 1187074,
@@ -801,7 +1373,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 32,
+      "bookmark_order": 47,
       "metrics": {
         "bookmark_count": 4895,
         "impression_count": 350148,
@@ -842,7 +1414,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 33,
+      "bookmark_order": 48,
       "metrics": {
         "bookmark_count": 862,
         "impression_count": 192180,
@@ -883,7 +1455,7 @@
       "source_url": "https://x.com/haru_AIgraph/status/2129661180700733750",
       "source_text": "【 Infinite KAWAII Photoshoot 】\n※prompt公開\n\nお気に入りのキャラが\nランダムで\nKAWAIIポージングしてくれます����\n\n想定外の表情まで出してくる\n無限KAWAIIの動画生成promptできました\n\nharu的には…正直…\nKAWAII過ぎてヤバいものを創ってしまった\nと思ってます…🫠\n\npromptはリプ欄に公開\n作成済みイラストにAIアプリで処理してみてください✨\n好みに仕上がったら引用RPおねがいしますね🤍\n\nYour favorite character does random KAWAII posing\nand shows expressions you didn’t expect.\nI made a video prompt that turns existing art into a 15-sec photoshoot.\nIf you use this prompt in the comment section, please quote-repost me🤍\n\n#haruのハルコレprompt\nSFW illustration, no nudity, no suggestive intent",
       "source_author_username": "haru_AIgraph",
-      "bookmark_order": 34,
+      "bookmark_order": 49,
       "metrics": {
         "bookmark_count": 338,
         "impression_count": 43275,
@@ -924,7 +1496,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 35,
+      "bookmark_order": 50,
       "metrics": {
         "bookmark_count": 4419,
         "impression_count": 504075,
@@ -965,7 +1537,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 36,
+      "bookmark_order": 51,
       "metrics": {
         "bookmark_count": 13820,
         "impression_count": 1466644,
@@ -1005,7 +1577,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 38,
+      "bookmark_order": 53,
       "metrics": {
         "bookmark_count": 1863,
         "impression_count": 541983,
@@ -1046,7 +1618,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 39,
+      "bookmark_order": 54,
       "metrics": {
         "bookmark_count": 2579,
         "impression_count": 141182,
@@ -1086,7 +1658,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 41,
+      "bookmark_order": 56,
       "metrics": {
         "bookmark_count": 482,
         "impression_count": 192026,
@@ -1127,7 +1699,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 43,
+      "bookmark_order": 58,
       "metrics": {
         "bookmark_count": 3867,
         "impression_count": 171848,
@@ -1167,7 +1739,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 45,
+      "bookmark_order": 60,
       "metrics": {
         "bookmark_count": 1205,
         "impression_count": 74171,
@@ -1207,7 +1779,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 47,
+      "bookmark_order": 62,
       "metrics": {
         "bookmark_count": 470,
         "impression_count": 28194,
@@ -1247,7 +1819,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 48,
+      "bookmark_order": 63,
       "metrics": {
         "bookmark_count": 271,
         "impression_count": 105392,
@@ -1288,7 +1860,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 49,
+      "bookmark_order": 64,
       "metrics": {
         "bookmark_count": 3327,
         "impression_count": 293043,
@@ -1329,7 +1901,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 50,
+      "bookmark_order": 65,
       "metrics": {
         "bookmark_count": 1224,
         "impression_count": 84059,
@@ -1369,7 +1941,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 51,
+      "bookmark_order": 66,
       "metrics": {
         "bookmark_count": 1357,
         "impression_count": 65543,
@@ -1410,7 +1982,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 53,
+      "bookmark_order": 68,
       "metrics": {
         "bookmark_count": 3607,
         "impression_count": 187756,
@@ -1451,7 +2023,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 53,
+      "bookmark_order": 68,
       "metrics": {
         "bookmark_count": 3607,
         "impression_count": 187756,
@@ -1491,7 +2063,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 57,
+      "bookmark_order": 72,
       "metrics": {
         "bookmark_count": 123,
         "impression_count": 31284,
@@ -1531,7 +2103,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 57,
+      "bookmark_order": 72,
       "metrics": {
         "bookmark_count": 123,
         "impression_count": 31284,
@@ -1572,7 +2144,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 61,
+      "bookmark_order": 76,
       "metrics": {
         "bookmark_count": 679,
         "impression_count": 15481074,
@@ -1613,7 +2185,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 63,
+      "bookmark_order": 78,
       "metrics": {
         "bookmark_count": 8261,
         "impression_count": 728399,
@@ -1653,7 +2225,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 64,
+      "bookmark_order": 79,
       "metrics": {
         "bookmark_count": 347,
         "impression_count": 20525,
@@ -1696,7 +2268,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 65,
+      "bookmark_order": 80,
       "metrics": {
         "bookmark_count": 137,
         "impression_count": 8860,
@@ -1736,7 +2308,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 66,
+      "bookmark_order": 81,
       "metrics": {
         "bookmark_count": 3381,
         "impression_count": 200025,
@@ -1776,7 +2348,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 67,
+      "bookmark_order": 82,
       "metrics": {
         "bookmark_count": 568,
         "impression_count": 28669,
@@ -1816,7 +2388,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 67,
+      "bookmark_order": 82,
       "metrics": {
         "bookmark_count": 568,
         "impression_count": 28669,
@@ -1856,7 +2428,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 67,
+      "bookmark_order": 82,
       "metrics": {
         "bookmark_count": 568,
         "impression_count": 28669,
@@ -1897,7 +2469,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 68,
+      "bookmark_order": 83,
       "metrics": {
         "bookmark_count": 1293,
         "impression_count": 112360,
@@ -1938,7 +2510,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 70,
+      "bookmark_order": 85,
       "metrics": {
         "bookmark_count": 5178,
         "impression_count": 346566,
@@ -1979,7 +2551,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 71,
+      "bookmark_order": 86,
       "metrics": {
         "bookmark_count": 1589,
         "impression_count": 136494,
@@ -2020,7 +2592,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 72,
+      "bookmark_order": 87,
       "metrics": {
         "bookmark_count": 4982,
         "impression_count": 1042955,
@@ -2062,7 +2634,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 73,
+      "bookmark_order": 88,
       "metrics": {
         "bookmark_count": 4863,
         "impression_count": 531617,
@@ -2103,7 +2675,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 74,
+      "bookmark_order": 89,
       "metrics": {
         "bookmark_count": 16095,
         "impression_count": 777784,
@@ -2144,7 +2716,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 75,
+      "bookmark_order": 90,
       "metrics": {
         "bookmark_count": 751,
         "impression_count": 78043,
@@ -2184,7 +2756,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 78,
+      "bookmark_order": 93,
       "metrics": {
         "bookmark_count": 5375,
         "impression_count": 1620748,
@@ -2225,7 +2797,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 79,
+      "bookmark_order": 94,
       "metrics": {
         "bookmark_count": 1675,
         "impression_count": 123679,
@@ -2267,7 +2839,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 80,
+      "bookmark_order": 95,
       "metrics": {
         "bookmark_count": 954,
         "impression_count": 97001,
@@ -2307,7 +2879,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 81,
+      "bookmark_order": 96,
       "metrics": {
         "bookmark_count": 1914,
         "impression_count": 133666,
@@ -2347,7 +2919,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 83,
+      "bookmark_order": 98,
       "metrics": {
         "bookmark_count": 36432,
         "impression_count": 2376533,
@@ -2388,7 +2960,7 @@
       "source_url": "https://x.com/maechin0210/status/2104901825271128115",
       "source_text": "これガチで最高すぎる。 https://t.co/vtR1PbVy3d https://t.co/8vuGUSryRT",
       "source_author_username": "maechin0210",
-      "bookmark_order": 84,
+      "bookmark_order": 99,
       "metrics": {
         "bookmark_count": 25945,
         "impression_count": 4489290,
@@ -2933,19 +3505,19 @@
   "tags": [
     {
       "name": "美少女・実写",
-      "count": 2
+      "count": 5
     },
     {
       "name": "美少女・アニメ/3D",
-      "count": 18
+      "count": 20
     },
     {
       "name": "AI動画・生成演出",
-      "count": 36
+      "count": 42
     },
     {
       "name": "ホラー・ゲーム作品",
-      "count": 11
+      "count": 18
     },
     {
       "name": "UI・モーション演出",
@@ -2953,11 +3525,11 @@
     },
     {
       "name": "3D・Live2D・キャラ制作",
-      "count": 26
+      "count": 28
     },
     {
       "name": "カメラワーク・映像演出",
-      "count": 12
+      "count": 18
     },
     {
       "name": "サウンド・音楽",
