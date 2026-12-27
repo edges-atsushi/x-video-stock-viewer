@@ -1,0 +1,27 @@
+name: decode-icons
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'icons-b64/**'
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode PNG icons
+        run: |
+          for f in apple-touch-icon icon-192 icon-512 favicon; do
+            base64 -d "icons-b64/$f.png.b64" > "$f.png"
+            ls -l "$f.png"
+          done
+      - name: Commit decoded icons
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apple-touch-icon.png icon-192.png icon-512.png favicon.png
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Decode app icon PNGs"
+          git push
