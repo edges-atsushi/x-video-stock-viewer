@@ -1,14 +1,14 @@
 {
   "account": "EDGES_APPS",
   "user_id": "2439958405",
-  "updated_at_jst": "2026-12-30 08:44 JST",
+  "updated_at_jst": "2026-12-31 08:36 JST",
   "bookmarks_scanned": 196,
   "bookmark_pages": 2,
   "more_bookmarks": false,
-  "video_posts": 132,
-  "video_files": 140,
+  "video_posts": 133,
+  "video_files": 141,
   "animated_gif_posts": 1,
-  "own_video_posts": 126,
+  "own_video_posts": 127,
   "referenced_video_posts": [
     {
       "post_id": "2096082120246763641",
@@ -41,13 +41,13 @@
       "source_post_id": "2104901825271128115"
     }
   ],
-  "downloaded_local": 100,
+  "downloaded_local": 101,
   "download_policy": "新しく追加した動画はローカル保存。以前の方針でローカル保存した新しい順の30本も保持。ローカルにない動画は mp4_url から随時取得可能。",
   "genres": [
     {
       "name": "ホラー・ゲーム作品",
       "slug": "horror-game",
-      "count": 26
+      "count": 27
     },
     {
       "name": "AI動画・生成演出",
@@ -82,6 +82,47 @@
   ],
   "items": [
     {
+      "post_id": "2137936385516753254",
+      "url": "https://x.com/LupaStudioDev/status/2137936385516753254",
+      "author_name": "Lupa | Indie Game Dev",
+      "author_username": "LupaStudioDev",
+      "created_at": "2026-12-29T15:38:49.000Z",
+      "created_at_jst": "2026-12-30 00:38 JST",
+      "text": "복도식 아파트입니다. 출구는 별도 문의 바랍니다.\n\nAn apartment with an exterior corridor. Please inquire separately about the exit.\n\n外廊下付きのマンションです。出口については別途お問い合わせください。\n\n#NOWHEREHOME #indiegame #horrorgame #インディーゲーム #ゲーム制作 #ホラーゲーム",
+      "genre": "ホラー・ゲーム作品",
+      "genre_slug": "horror-game",
+      "note": "ホラーゲーム『NOWHERE HOME』の外廊下付きマンションを、懐中電灯を持って一人称で進む映像",
+      "tags": [
+        "ホラー・ゲーム作品",
+        "カメラワーク・映像演出"
+      ],
+      "bookmark_order": 1,
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 2896,
+        "like_count": 75,
+        "quote_count": 1,
+        "reply_count": 4,
+        "repost_count": 6
+      },
+      "id": "2137936385516753254",
+      "video_index": 1,
+      "video_count": 1,
+      "duration_ms": 10766,
+      "width": 1080,
+      "height": 1350,
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2137935498371051520/img/pQR_jqN3zhFURtMg.jpg",
+      "mp4_url": "https://video.twimg.com/amplify_video/2137935498371051520/vid/avc1/1080x1350/DROA4IizW8i1xn2K.mp4",
+      "mp4_bitrate": 10368000,
+      "local_file": "videos/horror-game/2137936385516753254.mp4",
+      "media_type": "video",
+      "video_source": "own",
+      "source_post_id": "2137936385516753254",
+      "source_url": null,
+      "source_text": null,
+      "source_author_username": null
+    },
+    {
       "post_id": "2137156585520779473",
       "url": "https://x.com/edosan_ai/status/2137156585520779473",
       "author_name": "えど",
@@ -95,7 +136,7 @@
       "tags": [
         "UI・モーション演出"
       ],
-      "bookmark_order": 1,
+      "bookmark_order": 2,
       "metrics": {
         "bookmark_count": 26654,
         "impression_count": 2383941,
@@ -135,7 +176,7 @@
       "tags": [
         "ホラー・ゲーム作品"
       ],
-      "bookmark_order": 2,
+      "bookmark_order": 3,
       "metrics": {
         "bookmark_count": 622,
         "impression_count": 66755,
@@ -176,7 +217,7 @@
         "美少女・実写",
         "AI動画・生成演出"
       ],
-      "bookmark_order": 4,
+      "bookmark_order": 5,
       "metrics": {
         "bookmark_count": 474,
         "impression_count": 71605,
@@ -217,7 +258,7 @@
         "美少女・アニメ/3D",
         "AI動画・生成演出"
       ],
-      "bookmark_order": 5,
+      "bookmark_order": 6,
       "metrics": {
         "bookmark_count": 8156,
         "impression_count": 418733,
@@ -258,7 +299,7 @@
         "美少女・アニメ/3D",
         "AI動画・生成演出"
       ],
-      "bookmark_order": 6,
+      "bookmark_order": 7,
       "metrics": {
         "bookmark_count": 522,
         "impression_count": 37844,
@@ -299,7 +340,7 @@
         "ホラー・ゲーム作品",
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 7,
+      "bookmark_order": 8,
       "metrics": {
         "bookmark_count": 7,
         "impression_count": 1625,
@@ -340,7 +381,7 @@
         "ホラー・ゲーム作品",
         "サウンド・音楽"
       ],
-      "bookmark_order": 8,
+      "bookmark_order": 9,
       "metrics": {
         "bookmark_count": 63,
         "impression_count": 12523,
@@ -380,7 +421,7 @@
       "tags": [
         "3D・Live2D・キャラ制作"
       ],
-      "bookmark_order": 9,
+      "bookmark_order": 10,
       "metrics": {
         "bookmark_count": 4433,
         "impression_count": 158705,
@@ -420,7 +461,7 @@
       "tags": [
         "3D・Live2D・キャラ制作"
       ],
-      "bookmark_order": 9,
+      "bookmark_order": 10,
       "metrics": {
         "bookmark_count": 4433,
         "impression_count": 158705,
@@ -461,7 +502,7 @@
         "AI動画・生成演出",
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 10,
+      "bookmark_order": 11,
       "metrics": {
         "bookmark_count": 98,
         "impression_count": 4883,
@@ -502,7 +543,7 @@
         "ホラー・ゲーム作品",
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 11,
+      "bookmark_order": 12,
       "metrics": {
         "bookmark_count": 6,
         "impression_count": 660,
@@ -542,7 +583,7 @@
       "tags": [
         "ホラー・ゲーム作品"
       ],
-      "bookmark_order": 12,
+      "bookmark_order": 13,
       "metrics": {
         "bookmark_count": 450,
         "impression_count": 38154,
@@ -583,7 +624,7 @@
         "3D・Live2D・キャラ制作",
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 13,
+      "bookmark_order": 14,
       "metrics": {
         "bookmark_count": 2085,
         "impression_count": 130449,
@@ -623,7 +664,7 @@
       "tags": [
         "ホラー・ゲーム作品"
       ],
-      "bookmark_order": 14,
+      "bookmark_order": 15,
       "metrics": {
         "bookmark_count": 4022,
         "impression_count": 511143,
@@ -663,7 +704,7 @@
       "tags": [
         "その他"
       ],
-      "bookmark_order": 15,
+      "bookmark_order": 16,
       "metrics": {
         "bookmark_count": 1323,
         "impression_count": 478157,
@@ -703,7 +744,7 @@
       "tags": [
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 16,
+      "bookmark_order": 17,
       "metrics": {
         "bookmark_count": 10226,
         "impression_count": 3698108,
@@ -744,7 +785,7 @@
         "ホラー・ゲーム作品",
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 17,
+      "bookmark_order": 18,
       "metrics": {
         "bookmark_count": 1,
         "impression_count": 419,
@@ -785,7 +826,7 @@
         "ホラー・ゲーム作品",
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 17,
+      "bookmark_order": 18,
       "metrics": {
         "bookmark_count": 1,
         "impression_count": 419,
@@ -825,7 +866,7 @@
       "tags": [
         "ホラー・ゲーム作品"
       ],
-      "bookmark_order": 18,
+      "bookmark_order": 19,
       "metrics": {
         "bookmark_count": 1872,
         "impression_count": 243148,
@@ -867,7 +908,7 @@
         "AI動画・生成演出",
         "3D・Live2D・キャラ制作"
       ],
-      "bookmark_order": 133,
+      "bookmark_order": 134,
       "metrics": {
         "bookmark_count": 5505,
         "impression_count": 853978,
@@ -907,7 +948,7 @@
       "tags": [
         "UI・モーション演出"
       ],
-      "bookmark_order": 134,
+      "bookmark_order": 135,
       "metrics": {
         "bookmark_count": 16,
         "impression_count": 3640,
@@ -948,7 +989,7 @@
         "3D・Live2D・キャラ制作",
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 135,
+      "bookmark_order": 136,
       "metrics": {
         "bookmark_count": 7211,
         "impression_count": 2967174,
@@ -988,7 +1029,7 @@
       "tags": [
         "UI・モーション演出"
       ],
-      "bookmark_order": 137,
+      "bookmark_order": 138,
       "metrics": {
         "bookmark_count": 1141,
         "impression_count": 60413,
@@ -1028,7 +1069,7 @@
       "tags": [
         "AI動画・生成演出"
       ],
-      "bookmark_order": 139,
+      "bookmark_order": 140,
       "metrics": {
         "bookmark_count": 1582,
         "impression_count": 315303,
@@ -1068,7 +1109,7 @@
       "tags": [
         "AI動画・生成演出"
       ],
-      "bookmark_order": 145,
+      "bookmark_order": 146,
       "metrics": {
         "bookmark_count": 393,
         "impression_count": 46546,
@@ -1108,7 +1149,7 @@
       "tags": [
         "その他"
       ],
-      "bookmark_order": 146,
+      "bookmark_order": 147,
       "metrics": {
         "bookmark_count": 962,
         "impression_count": 73353,
@@ -1148,7 +1189,7 @@
       "tags": [
         "UI・モーション演出"
       ],
-      "bookmark_order": 148,
+      "bookmark_order": 149,
       "metrics": {
         "bookmark_count": 1195,
         "impression_count": 131094,
@@ -1189,7 +1230,7 @@
         "サウンド・音楽",
         "AI動画・生成演出"
       ],
-      "bookmark_order": 149,
+      "bookmark_order": 150,
       "metrics": {
         "bookmark_count": 133,
         "impression_count": 25091,
@@ -1229,7 +1270,7 @@
       "tags": [
         "その他"
       ],
-      "bookmark_order": 150,
+      "bookmark_order": 151,
       "metrics": {
         "bookmark_count": 364,
         "impression_count": 28119,
@@ -1269,7 +1310,7 @@
       "tags": [
         "AI動画・生成演出"
       ],
-      "bookmark_order": 152,
+      "bookmark_order": 153,
       "metrics": {
         "bookmark_count": 7268,
         "impression_count": 404209,
@@ -1309,7 +1350,7 @@
       "tags": [
         "AI動画・生成演出"
       ],
-      "bookmark_order": 153,
+      "bookmark_order": 154,
       "metrics": {
         "bookmark_count": 2158,
         "impression_count": 218512,
@@ -1350,7 +1391,7 @@
         "UI・モーション演出",
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 154,
+      "bookmark_order": 155,
       "metrics": {
         "bookmark_count": 216,
         "impression_count": 15325,
@@ -1390,7 +1431,7 @@
       "tags": [
         "その他"
       ],
-      "bookmark_order": 156,
+      "bookmark_order": 157,
       "metrics": {
         "bookmark_count": 155,
         "impression_count": 29415,
@@ -1430,7 +1471,7 @@
       "tags": [
         "UI・モーション演出"
       ],
-      "bookmark_order": 157,
+      "bookmark_order": 158,
       "metrics": {
         "bookmark_count": 11,
         "impression_count": 7136,
@@ -1470,7 +1511,7 @@
       "tags": [
         "サウンド・音楽"
       ],
-      "bookmark_order": 160,
+      "bookmark_order": 161,
       "metrics": {
         "bookmark_count": 1339,
         "impression_count": 83186,
@@ -1511,7 +1552,7 @@
         "3D・Live2D・キャラ制作",
         "AI動画・生成演出"
       ],
-      "bookmark_order": 161,
+      "bookmark_order": 162,
       "metrics": {
         "bookmark_count": 127,
         "impression_count": 16893,
@@ -1551,7 +1592,7 @@
       "tags": [
         "UI・モーション演出"
       ],
-      "bookmark_order": 163,
+      "bookmark_order": 164,
       "metrics": {
         "bookmark_count": 17226,
         "impression_count": 2153374,
@@ -1591,7 +1632,7 @@
       "tags": [
         "AI動画・生成演出"
       ],
-      "bookmark_order": 165,
+      "bookmark_order": 166,
       "metrics": {
         "bookmark_count": 1437,
         "impression_count": 196204,
@@ -1633,7 +1674,7 @@
         "AI動画・生成演出",
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 167,
+      "bookmark_order": 168,
       "metrics": {
         "bookmark_count": 1075,
         "impression_count": 77673,
@@ -1675,7 +1716,7 @@
         "AI動画・生成演出",
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 168,
+      "bookmark_order": 169,
       "metrics": {
         "bookmark_count": 266,
         "impression_count": 98379,
@@ -1715,7 +1756,7 @@
       "tags": [
         "UI・モーション演出"
       ],
-      "bookmark_order": 169,
+      "bookmark_order": 170,
       "metrics": {
         "bookmark_count": 172,
         "impression_count": 31421,
@@ -1757,7 +1798,7 @@
         "AI動画・生成演出",
         "サウンド・音楽"
       ],
-      "bookmark_order": 170,
+      "bookmark_order": 171,
       "metrics": {
         "bookmark_count": 411,
         "impression_count": 32146,
@@ -1797,7 +1838,7 @@
       "tags": [
         "その他"
       ],
-      "bookmark_order": 172,
+      "bookmark_order": 173,
       "metrics": {
         "bookmark_count": 32464,
         "impression_count": 1262998,
@@ -1838,7 +1879,7 @@
         "美少女・実写",
         "AI動画・生成演出"
       ],
-      "bookmark_order": 174,
+      "bookmark_order": 175,
       "metrics": {
         "bookmark_count": 468,
         "impression_count": 51606,
@@ -1880,7 +1921,7 @@
         "AI動画・生成演出",
         "カメラワーク・映像演出"
       ],
-      "bookmark_order": 180,
+      "bookmark_order": 181,
       "metrics": {
         "bookmark_count": 1119,
         "impression_count": 1526198,
@@ -1920,7 +1961,7 @@
       "tags": [
         "その他"
       ],
-      "bookmark_order": 182,
+      "bookmark_order": 183,
       "metrics": {
         "bookmark_count": 2938,
         "impression_count": 512808,
@@ -1960,7 +2001,7 @@
       "tags": [
         "AI動画・生成演出"
       ],
-      "bookmark_order": 187,
+      "bookmark_order": 188,
       "metrics": {
         "bookmark_count": 12398,
         "impression_count": 3406853,
@@ -2001,7 +2042,7 @@
         "美少女・アニメ/3D",
         "AI動画・生成演出"
       ],
-      "bookmark_order": 191,
+      "bookmark_order": 192,
       "metrics": {
         "bookmark_count": 1955,
         "impression_count": 197770,
@@ -2041,7 +2082,7 @@
       "tags": [
         "その他"
       ],
-      "bookmark_order": 192,
+      "bookmark_order": 193,
       "metrics": {
         "bookmark_count": 2700,
         "impression_count": 314721,
@@ -2081,7 +2122,7 @@
       "tags": [
         "AI動画・生成演出"
       ],
-      "bookmark_order": 193,
+      "bookmark_order": 194,
       "metrics": {
         "bookmark_count": 616,
         "impression_count": 82014,
@@ -2121,7 +2162,7 @@
       "tags": [
         "UI・モーション演出"
       ],
-      "bookmark_order": 194,
+      "bookmark_order": 195,
       "metrics": {
         "bookmark_count": 4443,
         "impression_count": 5087157,
@@ -2161,7 +2202,7 @@
       "tags": [
         "UI・モーション演出"
       ],
-      "bookmark_order": 195,
+      "bookmark_order": 196,
       "metrics": {
         "bookmark_count": 1168,
         "impression_count": 130208,
@@ -2378,7 +2419,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 20,
+      "bookmark_order": 21,
       "metrics": {
         "bookmark_count": 1396,
         "impression_count": 146661,
@@ -2420,7 +2461,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 21,
+      "bookmark_order": 22,
       "metrics": {
         "bookmark_count": 329,
         "impression_count": 26408,
@@ -2461,7 +2502,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 23,
+      "bookmark_order": 24,
       "metrics": {
         "bookmark_count": 237,
         "impression_count": 92069,
@@ -2502,7 +2543,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 24,
+      "bookmark_order": 25,
       "metrics": {
         "bookmark_count": 2490,
         "impression_count": 197095,
@@ -2543,7 +2584,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 25,
+      "bookmark_order": 26,
       "metrics": {
         "bookmark_count": 1319,
         "impression_count": 129278,
@@ -2583,7 +2624,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 26,
+      "bookmark_order": 27,
       "metrics": {
         "bookmark_count": 19531,
         "impression_count": 2170941,
@@ -2623,7 +2664,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 27,
+      "bookmark_order": 28,
       "metrics": {
         "bookmark_count": 90,
         "impression_count": 10850,
@@ -2664,7 +2705,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 28,
+      "bookmark_order": 29,
       "metrics": {
         "bookmark_count": 1812,
         "impression_count": 187294,
@@ -2706,7 +2747,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 29,
+      "bookmark_order": 30,
       "metrics": {
         "bookmark_count": 493,
         "impression_count": 41962,
@@ -2747,7 +2788,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 30,
+      "bookmark_order": 31,
       "metrics": {
         "bookmark_count": 10,
         "impression_count": 1770,
@@ -2787,7 +2828,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 31,
+      "bookmark_order": 32,
       "metrics": {
         "bookmark_count": 1172,
         "impression_count": 347735,
@@ -2828,7 +2869,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 32,
+      "bookmark_order": 33,
       "metrics": {
         "bookmark_count": 4,
         "impression_count": 565,
@@ -2869,7 +2910,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 33,
+      "bookmark_order": 34,
       "metrics": {
         "bookmark_count": 3295,
         "impression_count": 210581,
@@ -2909,7 +2950,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 34,
+      "bookmark_order": 35,
       "metrics": {
         "bookmark_count": 2221,
         "impression_count": 273585,
@@ -2950,7 +2991,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 35,
+      "bookmark_order": 36,
       "metrics": {
         "bookmark_count": 29,
         "impression_count": 3683,
@@ -2990,7 +3031,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 36,
+      "bookmark_order": 37,
       "metrics": {
         "bookmark_count": 45,
         "impression_count": 6972,
@@ -3031,7 +3072,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 38,
+      "bookmark_order": 39,
       "metrics": {
         "bookmark_count": 451,
         "impression_count": 33641,
@@ -3072,7 +3113,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 39,
+      "bookmark_order": 40,
       "metrics": {
         "bookmark_count": 801,
         "impression_count": 31996,
@@ -3113,7 +3154,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 40,
+      "bookmark_order": 41,
       "metrics": {
         "bookmark_count": 857,
         "impression_count": 81842,
@@ -3155,7 +3196,7 @@
       "source_url": "https://x.com/zaramentic/status/2135735519447597542",
       "source_text": "Opus5.6の3Dキャラモデリング、わかった！！\n驚き要素がないかと思って色々アプローチしてたんですが、見つかりました！！！\n\nというか識者の情報でそろそろ皆さんお気づきだと思うんですがOpus5.6ではマジで「リファレンスと同じ3Dモデル」が作れます\ntripoでもまだこの領域にないのでは？\n\n自分で色々やってると顔や髪がうまくいかないってのがあると思うんですが、リファレンス側を詰めればそれも悩む必要がない、でかすぎる\n\nリファレンスにターンテーブル動画を作ろうねって話は以前からありましたが、その精度にこだわる話まではあまりされてなかった気がします、AIがまだ完璧には作れなかったからね\nこの前提があるなら、動画や設定画の品質を高めればいいので3Dをめっちゃ時間かけて直すより手軽に確実性をあげれるわけですね\n\n作例では髪、特に後ろが粗いですがこれはリファレンスの影響であって、元から意識して3Dモデルに適した物を用意してあげれば解決（体格は微妙だったので普通に調整入れてます、ごめんね）\nしかもOpusの自己評価はこれでも完成度80%なので、まだ自走で詰めれます\n\nリトポやリダクションの話は一旦置いといて、ひとまずAIがこの領域まできたことを喜びたい😭",
       "source_author_username": "zaramentic",
-      "bookmark_order": 41,
+      "bookmark_order": 42,
       "metrics": {
         "bookmark_count": 3429,
         "impression_count": 147697,
@@ -3196,7 +3237,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 42,
+      "bookmark_order": 43,
       "metrics": {
         "bookmark_count": 3374,
         "impression_count": 170958,
@@ -3279,7 +3320,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 46,
+      "bookmark_order": 47,
       "metrics": {
         "bookmark_count": 183,
         "impression_count": 15531,
@@ -3320,7 +3361,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 48,
+      "bookmark_order": 49,
       "metrics": {
         "bookmark_count": 637,
         "impression_count": 65041,
@@ -3362,7 +3403,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 49,
+      "bookmark_order": 50,
       "metrics": {
         "bookmark_count": 7437,
         "impression_count": 627170,
@@ -3402,7 +3443,7 @@
       "source_url": "https://x.com/anulagarwal/status/2132002352681173153",
       "source_text": "I uploaded 6 games on YouTube and they earned me $1,000+ so far!! \n\nSo I created a video showcasing how uploading games on YouTube works, monetizing them and my actual earnings :) \n\nI have +8 games in review, 15-20 games being built with AI & I have partnered with few other developers to bring their games to YouTube :D\n\nAt this point I have become a solo-publisher lol\n\nLet me know what other topics around game-dev/marketing should I cover",
       "source_author_username": "anulagarwal",
-      "bookmark_order": 55,
+      "bookmark_order": 56,
       "metrics": {
         "bookmark_count": 823,
         "impression_count": 51625,
@@ -3445,7 +3486,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 56,
+      "bookmark_order": 57,
       "metrics": {
         "bookmark_count": 12311,
         "impression_count": 2431275,
@@ -3485,7 +3526,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 59,
+      "bookmark_order": 60,
       "metrics": {
         "bookmark_count": 2854,
         "impression_count": 127883,
@@ -3526,7 +3567,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 62,
+      "bookmark_order": 63,
       "metrics": {
         "bookmark_count": 6021,
         "impression_count": 380375,
@@ -3567,7 +3608,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 63,
+      "bookmark_order": 64,
       "metrics": {
         "bookmark_count": 641,
         "impression_count": 50700,
@@ -3608,7 +3649,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 64,
+      "bookmark_order": 65,
       "metrics": {
         "bookmark_count": 12871,
         "impression_count": 1187074,
@@ -3649,7 +3690,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 65,
+      "bookmark_order": 66,
       "metrics": {
         "bookmark_count": 4895,
         "impression_count": 350148,
@@ -3690,7 +3731,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 66,
+      "bookmark_order": 67,
       "metrics": {
         "bookmark_count": 862,
         "impression_count": 192180,
@@ -3731,7 +3772,7 @@
       "source_url": "https://x.com/haru_AIgraph/status/2129661180700733750",
       "source_text": "【 Infinite KAWAII Photoshoot 】\n※prompt公開\n\nお気に入りのキャラが\nランダムで\nKAWAIIポージングしてくれます����\n\n想定外の表情まで出してくる\n無限KAWAIIの動画生成promptできました\n\nharu的には…正直…\nKAWAII過ぎてヤバいものを創ってしまった\nと思ってます…🫠\n\npromptはリプ欄に公開\n作成済みイラストにAIアプリで処理してみてください✨\n好みに仕上がったら引用RPおねがいしますね🤍\n\nYour favorite character does random KAWAII posing\nand shows expressions you didn’t expect.\nI made a video prompt that turns existing art into a 15-sec photoshoot.\nIf you use this prompt in the comment section, please quote-repost me🤍\n\n#haruのハルコレprompt\nSFW illustration, no nudity, no suggestive intent",
       "source_author_username": "haru_AIgraph",
-      "bookmark_order": 67,
+      "bookmark_order": 68,
       "metrics": {
         "bookmark_count": 338,
         "impression_count": 43275,
@@ -3772,7 +3813,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 68,
+      "bookmark_order": 69,
       "metrics": {
         "bookmark_count": 4419,
         "impression_count": 504075,
@@ -3813,7 +3854,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 69,
+      "bookmark_order": 70,
       "metrics": {
         "bookmark_count": 13820,
         "impression_count": 1466644,
@@ -3853,7 +3894,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 71,
+      "bookmark_order": 72,
       "metrics": {
         "bookmark_count": 1863,
         "impression_count": 541983,
@@ -3894,7 +3935,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 72,
+      "bookmark_order": 73,
       "metrics": {
         "bookmark_count": 2579,
         "impression_count": 141182,
@@ -3934,7 +3975,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 74,
+      "bookmark_order": 75,
       "metrics": {
         "bookmark_count": 482,
         "impression_count": 192026,
@@ -3975,7 +4016,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 76,
+      "bookmark_order": 77,
       "metrics": {
         "bookmark_count": 3867,
         "impression_count": 171848,
@@ -4015,7 +4056,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 78,
+      "bookmark_order": 79,
       "metrics": {
         "bookmark_count": 1205,
         "impression_count": 74171,
@@ -4055,7 +4096,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 80,
+      "bookmark_order": 81,
       "metrics": {
         "bookmark_count": 470,
         "impression_count": 28194,
@@ -4095,7 +4136,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 81,
+      "bookmark_order": 82,
       "metrics": {
         "bookmark_count": 271,
         "impression_count": 105392,
@@ -4136,7 +4177,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 82,
+      "bookmark_order": 83,
       "metrics": {
         "bookmark_count": 3327,
         "impression_count": 293043,
@@ -4177,7 +4218,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 83,
+      "bookmark_order": 84,
       "metrics": {
         "bookmark_count": 1224,
         "impression_count": 84059,
@@ -4217,7 +4258,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 84,
+      "bookmark_order": 85,
       "metrics": {
         "bookmark_count": 1357,
         "impression_count": 65543,
@@ -4258,7 +4299,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 86,
+      "bookmark_order": 87,
       "metrics": {
         "bookmark_count": 3607,
         "impression_count": 187756,
@@ -4299,7 +4340,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 86,
+      "bookmark_order": 87,
       "metrics": {
         "bookmark_count": 3607,
         "impression_count": 187756,
@@ -4339,7 +4380,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 90,
+      "bookmark_order": 91,
       "metrics": {
         "bookmark_count": 123,
         "impression_count": 31284,
@@ -4379,7 +4420,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 90,
+      "bookmark_order": 91,
       "metrics": {
         "bookmark_count": 123,
         "impression_count": 31284,
@@ -4420,7 +4461,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 94,
+      "bookmark_order": 95,
       "metrics": {
         "bookmark_count": 679,
         "impression_count": 15481074,
@@ -4461,7 +4502,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 96,
+      "bookmark_order": 97,
       "metrics": {
         "bookmark_count": 8261,
         "impression_count": 728399,
@@ -4501,7 +4542,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 97,
+      "bookmark_order": 98,
       "metrics": {
         "bookmark_count": 347,
         "impression_count": 20525,
@@ -4544,7 +4585,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 98,
+      "bookmark_order": 99,
       "metrics": {
         "bookmark_count": 137,
         "impression_count": 8860,
@@ -4584,7 +4625,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 99,
+      "bookmark_order": 100,
       "metrics": {
         "bookmark_count": 3381,
         "impression_count": 200025,
@@ -4624,7 +4665,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 100,
+      "bookmark_order": 101,
       "metrics": {
         "bookmark_count": 568,
         "impression_count": 28669,
@@ -4664,7 +4705,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 100,
+      "bookmark_order": 101,
       "metrics": {
         "bookmark_count": 568,
         "impression_count": 28669,
@@ -4704,7 +4745,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 100,
+      "bookmark_order": 101,
       "metrics": {
         "bookmark_count": 568,
         "impression_count": 28669,
@@ -4745,7 +4786,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 101,
+      "bookmark_order": 102,
       "metrics": {
         "bookmark_count": 1293,
         "impression_count": 112360,
@@ -4786,7 +4827,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 103,
+      "bookmark_order": 104,
       "metrics": {
         "bookmark_count": 5178,
         "impression_count": 346566,
@@ -4827,7 +4868,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 104,
+      "bookmark_order": 105,
       "metrics": {
         "bookmark_count": 1589,
         "impression_count": 136494,
@@ -4868,7 +4909,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 105,
+      "bookmark_order": 106,
       "metrics": {
         "bookmark_count": 4982,
         "impression_count": 1042955,
@@ -4910,7 +4951,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 106,
+      "bookmark_order": 107,
       "metrics": {
         "bookmark_count": 4863,
         "impression_count": 531617,
@@ -4951,7 +4992,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 107,
+      "bookmark_order": 108,
       "metrics": {
         "bookmark_count": 16095,
         "impression_count": 777784,
@@ -4992,7 +5033,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 108,
+      "bookmark_order": 109,
       "metrics": {
         "bookmark_count": 751,
         "impression_count": 78043,
@@ -5032,7 +5073,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 111,
+      "bookmark_order": 112,
       "metrics": {
         "bookmark_count": 5375,
         "impression_count": 1620748,
@@ -5073,7 +5114,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 112,
+      "bookmark_order": 113,
       "metrics": {
         "bookmark_count": 1675,
         "impression_count": 123679,
@@ -5115,7 +5156,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 113,
+      "bookmark_order": 114,
       "metrics": {
         "bookmark_count": 954,
         "impression_count": 97001,
@@ -5155,7 +5196,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 114,
+      "bookmark_order": 115,
       "metrics": {
         "bookmark_count": 1914,
         "impression_count": 133666,
@@ -5195,7 +5236,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 116,
+      "bookmark_order": 117,
       "metrics": {
         "bookmark_count": 36432,
         "impression_count": 2376533,
@@ -5236,7 +5277,7 @@
       "source_url": "https://x.com/maechin0210/status/2104901825271128115",
       "source_text": "これガチで最高すぎる。 https://t.co/vtR1PbVy3d https://t.co/8vuGUSryRT",
       "source_author_username": "maechin0210",
-      "bookmark_order": 117,
+      "bookmark_order": 118,
       "metrics": {
         "bookmark_count": 25945,
         "impression_count": 4489290,
@@ -5277,7 +5318,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 118,
+      "bookmark_order": 119,
       "metrics": {
         "bookmark_count": 394,
         "impression_count": 2033196,
@@ -5317,7 +5358,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 120,
+      "bookmark_order": 121,
       "metrics": {
         "bookmark_count": 1799,
         "impression_count": 390731,
@@ -5357,7 +5398,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 121,
+      "bookmark_order": 122,
       "metrics": {
         "bookmark_count": 369,
         "impression_count": 19329,
@@ -5398,7 +5439,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 122,
+      "bookmark_order": 123,
       "metrics": {
         "bookmark_count": 3358,
         "impression_count": 538315,
@@ -5439,7 +5480,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 124,
+      "bookmark_order": 125,
       "metrics": {
         "bookmark_count": 1395,
         "impression_count": 229288,
@@ -5480,7 +5521,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 126,
+      "bookmark_order": 127,
       "metrics": {
         "bookmark_count": 313,
         "impression_count": 24564,
@@ -5521,7 +5562,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 127,
+      "bookmark_order": 128,
       "metrics": {
         "bookmark_count": 2331,
         "impression_count": 237119,
@@ -5562,7 +5603,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 127,
+      "bookmark_order": 128,
       "metrics": {
         "bookmark_count": 2331,
         "impression_count": 237119,
@@ -5603,7 +5644,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 127,
+      "bookmark_order": 128,
       "metrics": {
         "bookmark_count": 2331,
         "impression_count": 237119,
@@ -5644,7 +5685,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 128,
+      "bookmark_order": 129,
       "metrics": {
         "bookmark_count": 742,
         "impression_count": 70908,
@@ -5685,7 +5726,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 129,
+      "bookmark_order": 130,
       "metrics": {
         "bookmark_count": 1006,
         "impression_count": 113170,
@@ -5726,7 +5767,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 131,
+      "bookmark_order": 132,
       "metrics": {
         "bookmark_count": 786,
         "impression_count": 116803,
@@ -5767,7 +5808,7 @@
       "source_url": null,
       "source_text": null,
       "source_author_username": null,
-      "bookmark_order": 132,
+      "bookmark_order": 133,
       "metrics": {
         "bookmark_count": 1866,
         "impression_count": 362929,
@@ -5793,7 +5834,7 @@
     },
     {
       "name": "ホラー・ゲーム作品",
-      "count": 27
+      "count": 28
     },
     {
       "name": "UI・モーション演出",
@@ -5805,7 +5846,7 @@
     },
     {
       "name": "カメラワーク・映像演出",
-      "count": 30
+      "count": 31
     },
     {
       "name": "サウンド・音楽",
